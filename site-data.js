@@ -28,8 +28,8 @@ window.SITE_DATA = {
     "photo": "assets/lei-feng.jpg"
   },
   "about": {
-    "html": "I am a Full Professor at <a href=\"https://palm.seu.edu.cn/\">PALM Lab</a>, <a href=\"https://cs.seu.edu.cn/\">School of Computer Science and Engineering, Southeast University, China</a>. I am also affiliated with RIKEN Center for Advanced Intelligence Project, as a Visiting Scientist (part-time). I earned my PhD degree from Nanyang Technological University, Singapore. My research focuses on reliable learning and decision making in AI agents, including reinforcement learning, tool use, world models, conversational interaction, and memory. I also study AI security, robustness, and privacy.",
-    "text": "I am a Full Professor at PALM Lab, School of Computer Science and Engineering, Southeast University, China. I am also affiliated with RIKEN Center for Advanced Intelligence Project, as a Visiting Scientist (part-time). I earned my PhD degree from Nanyang Technological University, Singapore. My research focuses on reliable learning and decision making in AI agents, including reinforcement learning, tool use, world models, conversational interaction, and memory. I also study AI security, robustness, and privacy."
+    "html": "I am a Full Professor at <a href=\"https://palm.seu.edu.cn/\">PALM Lab</a>, <a href=\"https://cs.seu.edu.cn/\">School of Computer Science and Engineering, Southeast University, China</a>. I earned my PhD degree from Nanyang Technological University, Singapore. My research focuses on reliable learning and decision making in AI agents, including reinforcement learning, tool use, world models, conversational interaction, and memory. I also study AI security, robustness, and privacy.",
+    "text": "I am a Full Professor at PALM Lab, School of Computer Science and Engineering, Southeast University, China. I earned my PhD degree from Nanyang Technological University, Singapore. My research focuses on reliable learning and decision making in AI agents, including reinforcement learning, tool use, world models, conversational interaction, and memory. I also study AI security, robustness, and privacy."
   },
   "researchThemes": [
     {

@@ -519,25 +519,9 @@ window.SITE_DATA = {
           "cardLabel": "Multimodal adversarial attacks"
         },
         {
-          "title": "When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills",
+          "publicationId": 135,
           "label": "AntiSkillBench: Privacy and impersonation risks in persona skills",
-          "cardLabel": "AntiSkillBench",
-          "arxiv": {
-            "id": "2608.03700",
-            "url": "https://arxiv.org/abs/2608.03700",
-            "title": "When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills",
-            "authors": [
-              "Yongli Xiang",
-              "Zhifang Zhang",
-              "Bojun Yang",
-              "Ziming Hong",
-              "Lei Feng",
-              "Miao Xu",
-              "Tongliang Liu"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2608.03700",
-            "verifiedOn": "2026-10-31"
-          }
+          "cardLabel": "AntiSkillBench"
         },
         {
           "title": "When Collaboration Becomes a Trigger: Collective Evidence-Threshold Backdoors in Multi-Agent Systems",
@@ -568,6 +552,24 @@ window.SITE_DATA = {
     }
   ],
   "publications": [
+    {
+      "title": "When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills.",
+      "authorsHtml": "Yongli Xiang, Zhifang Zhang, Bojun Yang, Ziming Hong, <b>Lei Feng</b>, Miao Xu, Tongliang Liu.",
+      "venueHtml": "<i>Proceedings of the 41st AAAI Conference on Artificial Intelligence (<b>AAAI'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://arxiv.org/abs/2608.03700",
+      "noteHtml": "",
+      "sourceIndex": 135
+    },
+    {
+      "title": "COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning.",
+      "authorsHtml": "Jinchang Zhang, Mingxuan Xia, Ziyi Weng, Gongsheng Yuan, <b>Lei Feng</b>, Zhen Zhu, Peng LU, Haobo Wang.",
+      "venueHtml": "<i>Proceedings of the 41st AAAI Conference on Artificial Intelligence (<b>AAAI'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "",
+      "noteHtml": "",
+      "sourceIndex": 136
+    },
     {
       "title": "MacroMind: Macro Placement via Multi-Agent Structural Reasoning.",
       "authorsHtml": "Zihan Ma, Yubo Hou, Minnan Luo, Jinhai Hu, <b>Lei Feng</b>, Wenya Wang, Zhuoyi Lin.",

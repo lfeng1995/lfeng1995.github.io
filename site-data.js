@@ -575,26 +575,6 @@ window.SITE_DATA = {
           "cardLabel": "AntiSkillBench"
         },
         {
-          "title": "Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification",
-          "label": "Blindfold: Protecting multimodal models against unauthorized transfer",
-          "cardLabel": "Blindfold",
-          "arxiv": {
-            "id": "2612.06931",
-            "url": "https://arxiv.org/abs/2612.06931",
-            "title": "Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification",
-            "authors": [
-              "Zhifang Zhang",
-              "Weitong Chen",
-              "Olaf Maennel",
-              "Wei Emma Zhang",
-              "Lei Feng",
-              "Miao Xu"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2612.06931",
-            "verifiedOn": "2026-12-17"
-          }
-        },
-        {
           "title": "Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence",
           "label": "Afterglow: Test-time backdoor detection for GUI agents",
           "cardLabel": "Afterglow",
@@ -616,71 +596,6 @@ window.SITE_DATA = {
           }
         },
         {
-          "title": "Context-Shielded Backdoor Attack against Large Vision-Language Models",
-          "label": "StripWake: Backdoors activated by visual token compression",
-          "cardLabel": "StripWake",
-          "arxiv": {
-            "id": "2611.01252",
-            "url": "https://arxiv.org/abs/2611.01252",
-            "title": "Context-Shielded Backdoor Attack against Large Vision-Language Models",
-            "authors": [
-              "Zhifang Zhang",
-              "Qiang Huang",
-              "Chenpeng Wang",
-              "Weitong Chen",
-              "Olaf Maennel",
-              "Wei Emma Zhang",
-              "Lei Feng",
-              "Lei Zhang",
-              "Miao Xu"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2611.01252",
-            "verifiedOn": "2026-12-17"
-          }
-        },
-        {
-          "title": "Detecting Chain-of-Thought Hijacking in Backdoored Multimodal Large Reasoning Models",
-          "label": "InertiaGuard: Detecting chain-of-thought hijacking",
-          "cardLabel": "InertiaGuard",
-          "arxiv": {
-            "id": "2610.16598",
-            "url": "https://arxiv.org/abs/2610.16598",
-            "title": "Detecting Chain-of-Thought Hijacking in Backdoored Multimodal Large Reasoning Models",
-            "authors": [
-              "Zhifang Zhang",
-              "Qi Wei",
-              "Weitong Chen",
-              "Olaf Maennel",
-              "Wei Emma Zhang",
-              "Zuomin Ren",
-              "Lei Feng",
-              "Miao Xu"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2610.16598",
-            "verifiedOn": "2026-12-17"
-          }
-        },
-        {
-          "title": "Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions",
-          "label": "OrthoPurify: Removing backdoors from vision-language models",
-          "cardLabel": "OrthoPurify",
-          "arxiv": {
-            "id": "2610.09941",
-            "url": "https://arxiv.org/abs/2610.09941",
-            "title": "Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions",
-            "authors": [
-              "Bojun Yang",
-              "Haochen Zhou",
-              "Zhifang Zhang",
-              "Haobo Wang",
-              "Songze Li",
-              "Lei Feng"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2610.09941",
-            "verifiedOn": "2026-12-17"
-          }
-        },
-        {
           "title": "When Collaboration Becomes a Trigger: Collective Evidence-Threshold Backdoors in Multi-Agent Systems",
           "label": "BCBI & LATTE: Collective backdoor attacks and defenses",
           "cardLabel": "BCBI & LATTE",
@@ -698,7 +613,7 @@ window.SITE_DATA = {
           }
         }
       ],
-      "overview": "I study how backdoors affect vision-language models and the agents that use them. My work includes detecting compromised actions in GUI agents, identifying hijacked reasoning, and removing backdoors from model weights. I also investigate adversarial robustness, privacy, and protection against unauthorized model use.",
+      "overview": "I study how backdoors affect vision-language models and AI agents. My work examines how to detect malicious actions before a GUI agent executes them and how messages from multiple agents can jointly trigger a backdoor. I also study adversarial robustness, privacy leakage, and impersonation risks.",
       "diagram": "assets/research-security.svg",
       "diagramAlt": "Backdoor and adversarial attacks target an AI model, while detection, robustness, and privacy defenses protect the system.",
       "primaryPublicationIds": [
@@ -2089,7 +2004,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Conference Area Chair",
-      "html": "<ul> <li><p> International Conference on Machine Learning (ICML): 2025, 2026, 2027 </p></li> <li><p> International Conference on Learning Representations (ICLR): 2025, 2026, 2027 </p></li> <li><p> Annual Conference on Neural Information Processing Systems (NeurIPS): 2024, 2025, 2026 </p></li> <li><p> AAAI Conference on Artificial Intelligence (AAAI): 2026, 2027 </p></li> <li><p> International Joint Conference on Artificial Intelligence (IJCAI): 2025, 2026 </p></li> </ul>",
+      "html": "<ul> <li><p> International Conference on Machine Learning (ICML): 2025, 2026, 2027 </p></li> <li><p> International Conference on Learning Representations (ICLR): 2025, 2026, 2027 </p></li> <li><p> Annual Conference on Neural Information Processing Systems (NeurIPS): 2024, 2025, 2026 (Top AC) </p></li> <li><p> AAAI Conference on Artificial Intelligence (AAAI): 2026, 2027 </p></li> <li><p> International Joint Conference on Artificial Intelligence (IJCAI): 2025, 2026 </p></li> <li><p> ACM International Conference on Multimedia (ACM MM): 2027 </p></li> </ul>",
       "items": [
         {
           "text": "International Conference on Machine Learning (ICML): 2025, 2026, 2027",
@@ -2100,8 +2015,8 @@ window.SITE_DATA = {
           "html": "International Conference on Learning Representations (ICLR): 2025, 2026, 2027"
         },
         {
-          "text": "Annual Conference on Neural Information Processing Systems (NeurIPS): 2024, 2025, 2026",
-          "html": "Annual Conference on Neural Information Processing Systems (NeurIPS): 2024, 2025, 2026"
+          "text": "Annual Conference on Neural Information Processing Systems (NeurIPS): 2024, 2025, 2026 (Top AC)",
+          "html": "Annual Conference on Neural Information Processing Systems (NeurIPS): 2024, 2025, 2026 (Top AC)"
         },
         {
           "text": "AAAI Conference on Artificial Intelligence (AAAI): 2026, 2027",
@@ -2110,6 +2025,10 @@ window.SITE_DATA = {
         {
           "text": "International Joint Conference on Artificial Intelligence (IJCAI): 2025, 2026",
           "html": "International Joint Conference on Artificial Intelligence (IJCAI): 2025, 2026"
+        },
+        {
+          "text": "ACM International Conference on Multimedia (ACM MM): 2027",
+          "html": "ACM International Conference on Multimedia (ACM MM): 2027"
         }
       ]
     },
@@ -2913,11 +2832,7 @@ window.SITE_DATA = {
       "url": "https://scholar.google.com.sg/citations?hl=en&user=KomQOFkAAAAJ&view_op=list_works&sortby=pubdate",
       "checkedOn": "2026-12-17",
       "addedArxivIds": [
-        "2612.06931",
         "2612.05190",
-        "2611.01252",
-        "2610.16598",
-        "2610.09941",
         "2609.03324",
         "2606.15455"
       ]

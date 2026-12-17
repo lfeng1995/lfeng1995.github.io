@@ -443,9 +443,60 @@ window.SITE_DATA = {
             "verificationUrl": "https://arxiv.org/abs/2607.22724",
             "verifiedOn": "2026-10-31"
           }
+        },
+        {
+          "title": "DE-Venus: A Data-Efficient RLVR Framework for Large Language Models",
+          "label": "DE-Venus: Data-efficient reinforcement learning with verifiable rewards",
+          "cardLabel": "DE-Venus",
+          "arxiv": {
+            "id": "2609.03324",
+            "url": "https://arxiv.org/abs/2609.03324",
+            "title": "DE-Venus: A Data-Efficient RLVR Framework for Large Language Models",
+            "authors": [
+              "Shenzhi Yang",
+              "Guangcheng Zhu",
+              "Kai Tang",
+              "Zhengqing Zang",
+              "Xing Zheng",
+              "Haobo Wang",
+              "Yingfan Ma",
+              "Bowen Song",
+              "Bo Han",
+              "Bo An",
+              "Lei Feng",
+              "Weiqiang Wang",
+              "Junbo Zhao",
+              "Gang Chen"
+            ],
+            "verificationUrl": "https://arxiv.org/abs/2609.03324",
+            "verifiedOn": "2026-12-17"
+          }
+        },
+        {
+          "title": "Understanding Diversity Collapse in RLVR via the Lens of Overtraining",
+          "label": "BBG: Understanding and mitigating diversity collapse in RLVR",
+          "cardLabel": "BBG",
+          "arxiv": {
+            "id": "2606.15455",
+            "url": "https://arxiv.org/abs/2606.15455",
+            "title": "Understanding Diversity Collapse in RLVR via the Lens of Overtraining",
+            "authors": [
+              "Suqin Yuan",
+              "Jinkun Chen",
+              "Jiyang Zheng",
+              "Muyang Li",
+              "Lei Feng",
+              "Dadong Wang",
+              "Tao Xiang",
+              "Tongliang Liu",
+              "Bo An"
+            ],
+            "verificationUrl": "https://arxiv.org/abs/2606.15455",
+            "verifiedOn": "2026-12-17"
+          }
         }
       ],
-      "overview": "I develop reinforcement learning methods for agents facing sparse rewards and long decision sequences. My work focuses on assigning credit to useful actions, accounting for historical context and execution dependencies, stabilizing policy optimization, and learning from the joint decisions of collaborating agents.",
+      "overview": "I study how agents learn from sparse rewards over many steps. My work uses action histories and dependencies to assign credit, stabilize policy updates, and train agents to make decisions together. I also study how to use verifiable rewards efficiently while preserving diverse reasoning strategies.",
       "diagram": "assets/research-rl.svg",
       "diagramAlt": "A policy interacts with an environment, generates rollouts, assigns credit to individual steps, and updates through feedback.",
       "primaryPublicationIds": [
@@ -524,6 +575,112 @@ window.SITE_DATA = {
           "cardLabel": "AntiSkillBench"
         },
         {
+          "title": "Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification",
+          "label": "Blindfold: Protecting multimodal models against unauthorized transfer",
+          "cardLabel": "Blindfold",
+          "arxiv": {
+            "id": "2612.06931",
+            "url": "https://arxiv.org/abs/2612.06931",
+            "title": "Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification",
+            "authors": [
+              "Zhifang Zhang",
+              "Weitong Chen",
+              "Olaf Maennel",
+              "Wei Emma Zhang",
+              "Lei Feng",
+              "Miao Xu"
+            ],
+            "verificationUrl": "https://arxiv.org/abs/2612.06931",
+            "verifiedOn": "2026-12-17"
+          }
+        },
+        {
+          "title": "Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence",
+          "label": "Afterglow: Test-time backdoor detection for GUI agents",
+          "cardLabel": "Afterglow",
+          "arxiv": {
+            "id": "2612.05190",
+            "url": "https://arxiv.org/abs/2612.05190",
+            "title": "Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence",
+            "authors": [
+              "Zhifang Zhang",
+              "Weitong Chen",
+              "Olaf Maennel",
+              "Wei Emma Zhang",
+              "Hao Chen",
+              "Lei Feng",
+              "Miao Xu"
+            ],
+            "verificationUrl": "https://arxiv.org/abs/2612.05190",
+            "verifiedOn": "2026-12-17"
+          }
+        },
+        {
+          "title": "Context-Shielded Backdoor Attack against Large Vision-Language Models",
+          "label": "StripWake: Backdoors activated by visual token compression",
+          "cardLabel": "StripWake",
+          "arxiv": {
+            "id": "2611.01252",
+            "url": "https://arxiv.org/abs/2611.01252",
+            "title": "Context-Shielded Backdoor Attack against Large Vision-Language Models",
+            "authors": [
+              "Zhifang Zhang",
+              "Qiang Huang",
+              "Chenpeng Wang",
+              "Weitong Chen",
+              "Olaf Maennel",
+              "Wei Emma Zhang",
+              "Lei Feng",
+              "Lei Zhang",
+              "Miao Xu"
+            ],
+            "verificationUrl": "https://arxiv.org/abs/2611.01252",
+            "verifiedOn": "2026-12-17"
+          }
+        },
+        {
+          "title": "Detecting Chain-of-Thought Hijacking in Backdoored Multimodal Large Reasoning Models",
+          "label": "InertiaGuard: Detecting chain-of-thought hijacking",
+          "cardLabel": "InertiaGuard",
+          "arxiv": {
+            "id": "2610.16598",
+            "url": "https://arxiv.org/abs/2610.16598",
+            "title": "Detecting Chain-of-Thought Hijacking in Backdoored Multimodal Large Reasoning Models",
+            "authors": [
+              "Zhifang Zhang",
+              "Qi Wei",
+              "Weitong Chen",
+              "Olaf Maennel",
+              "Wei Emma Zhang",
+              "Zuomin Ren",
+              "Lei Feng",
+              "Miao Xu"
+            ],
+            "verificationUrl": "https://arxiv.org/abs/2610.16598",
+            "verifiedOn": "2026-12-17"
+          }
+        },
+        {
+          "title": "Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions",
+          "label": "OrthoPurify: Removing backdoors from vision-language models",
+          "cardLabel": "OrthoPurify",
+          "arxiv": {
+            "id": "2610.09941",
+            "url": "https://arxiv.org/abs/2610.09941",
+            "title": "Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions",
+            "authors": [
+              "Bojun Yang",
+              "Haochen Zhou",
+              "Zhifang Zhang",
+              "Haobo Wang",
+              "Songze Li",
+              "Lei Feng"
+            ],
+            "verificationUrl": "https://arxiv.org/abs/2610.09941",
+            "verifiedOn": "2026-12-17"
+          }
+        },
+        {
           "title": "When Collaboration Becomes a Trigger: Collective Evidence-Threshold Backdoors in Multi-Agent Systems",
           "label": "BCBI & LATTE: Collective backdoor attacks and defenses",
           "cardLabel": "BCBI & LATTE",
@@ -541,7 +698,7 @@ window.SITE_DATA = {
           }
         }
       ],
-      "overview": "I study the security, reliability, robustness, and privacy of AI agents and language and vision-language models. My work examines backdoors in multimodal alignment and compositional understanding, and develops defenses that preserve useful capabilities. I also investigate adversarial robustness and privacy risks.",
+      "overview": "I study how backdoors affect vision-language models and the agents that use them. My work includes detecting compromised actions in GUI agents, identifying hijacked reasoning, and removing backdoors from model weights. I also investigate adversarial robustness, privacy, and protection against unauthorized model use.",
       "diagram": "assets/research-security.svg",
       "diagramAlt": "Backdoor and adversarial attacks target an AI model, while detection, robustness, and privacy defenses protect the system.",
       "primaryPublicationIds": [
@@ -2616,12 +2773,154 @@ window.SITE_DATA = {
         ],
         "verificationUrl": "https://arxiv.org/abs/2608.01085",
         "searchedOn": "2026-10-31"
+      },
+      {
+        "sourceTitle": "De-venus: A data-efficient rlvr framework for large language models",
+        "id": "2609.03324",
+        "url": "https://arxiv.org/abs/2609.03324",
+        "title": "DE-Venus: A Data-Efficient RLVR Framework for Large Language Models",
+        "authors": [
+          "Shenzhi Yang",
+          "Guangcheng Zhu",
+          "Kai Tang",
+          "Zhengqing Zang",
+          "Xing Zheng",
+          "Haobo Wang",
+          "Yingfan Ma",
+          "Bowen Song",
+          "Bo Han",
+          "Bo An",
+          "Lei Feng",
+          "Weiqiang Wang",
+          "Junbo Zhao",
+          "Gang Chen"
+        ],
+        "verificationUrl": "https://arxiv.org/abs/2609.03324",
+        "searchedOn": "2026-12-17"
+      },
+      {
+        "sourceTitle": "Understanding Diversity Collapse in RLVR via the Lens of Overtraining",
+        "id": "2606.15455",
+        "url": "https://arxiv.org/abs/2606.15455",
+        "title": "Understanding Diversity Collapse in RLVR via the Lens of Overtraining",
+        "authors": [
+          "Suqin Yuan",
+          "Jinkun Chen",
+          "Jiyang Zheng",
+          "Muyang Li",
+          "Lei Feng",
+          "Dadong Wang",
+          "Tao Xiang",
+          "Tongliang Liu",
+          "Bo An"
+        ],
+        "verificationUrl": "https://arxiv.org/abs/2606.15455",
+        "searchedOn": "2026-12-17"
+      },
+      {
+        "sourceTitle": "Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification",
+        "id": "2612.06931",
+        "url": "https://arxiv.org/abs/2612.06931",
+        "title": "Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification",
+        "authors": [
+          "Zhifang Zhang",
+          "Weitong Chen",
+          "Olaf Maennel",
+          "Wei Emma Zhang",
+          "Lei Feng",
+          "Miao Xu"
+        ],
+        "verificationUrl": "https://arxiv.org/abs/2612.06931",
+        "searchedOn": "2026-12-17"
+      },
+      {
+        "sourceTitle": "Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence",
+        "id": "2612.05190",
+        "url": "https://arxiv.org/abs/2612.05190",
+        "title": "Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence",
+        "authors": [
+          "Zhifang Zhang",
+          "Weitong Chen",
+          "Olaf Maennel",
+          "Wei Emma Zhang",
+          "Hao Chen",
+          "Lei Feng",
+          "Miao Xu"
+        ],
+        "verificationUrl": "https://arxiv.org/abs/2612.05190",
+        "searchedOn": "2026-12-17"
+      },
+      {
+        "sourceTitle": "Context-Shielded Backdoor Attack against Large Vision-Language Models",
+        "id": "2611.01252",
+        "url": "https://arxiv.org/abs/2611.01252",
+        "title": "Context-Shielded Backdoor Attack against Large Vision-Language Models",
+        "authors": [
+          "Zhifang Zhang",
+          "Qiang Huang",
+          "Chenpeng Wang",
+          "Weitong Chen",
+          "Olaf Maennel",
+          "Wei Emma Zhang",
+          "Lei Feng",
+          "Lei Zhang",
+          "Miao Xu"
+        ],
+        "verificationUrl": "https://arxiv.org/abs/2611.01252",
+        "searchedOn": "2026-12-17"
+      },
+      {
+        "sourceTitle": "Detecting Chain-of-Thought Hijacking in Backdoored Multimodal Large Reasoning Models",
+        "id": "2610.16598",
+        "url": "https://arxiv.org/abs/2610.16598",
+        "title": "Detecting Chain-of-Thought Hijacking in Backdoored Multimodal Large Reasoning Models",
+        "authors": [
+          "Zhifang Zhang",
+          "Qi Wei",
+          "Weitong Chen",
+          "Olaf Maennel",
+          "Wei Emma Zhang",
+          "Zuomin Ren",
+          "Lei Feng",
+          "Miao Xu"
+        ],
+        "verificationUrl": "https://arxiv.org/abs/2610.16598",
+        "searchedOn": "2026-12-17"
+      },
+      {
+        "sourceTitle": "Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions",
+        "id": "2610.09941",
+        "url": "https://arxiv.org/abs/2610.09941",
+        "title": "Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions",
+        "authors": [
+          "Bojun Yang",
+          "Haochen Zhou",
+          "Zhifang Zhang",
+          "Haobo Wang",
+          "Songze Li",
+          "Lei Feng"
+        ],
+        "verificationUrl": "https://arxiv.org/abs/2610.09941",
+        "searchedOn": "2026-12-17"
       }
     ],
     "experienceSource": {
       "file": "codex-clipboard-681cb169-adcb-4df7-9bd8-fdf25718271e.png",
       "suppliedOn": "2026-10-30",
       "description": "User-provided employment history screenshot."
+    },
+    "scholarReview": {
+      "url": "https://scholar.google.com.sg/citations?hl=en&user=KomQOFkAAAAJ&view_op=list_works&sortby=pubdate",
+      "checkedOn": "2026-12-17",
+      "addedArxivIds": [
+        "2612.06931",
+        "2612.05190",
+        "2611.01252",
+        "2610.16598",
+        "2610.09941",
+        "2609.03324",
+        "2606.15455"
+      ]
     }
   },
   "team": [

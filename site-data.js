@@ -144,62 +144,14 @@ window.SITE_DATA = {
           "cardLabel": "SimPatch"
         },
         {
-          "title": "Beyond the Final Embedding: Retrieving Memories from Token-Level Evidence",
+          "publicationId": 142,
           "label": "Beyond the Final Embedding: Memory Retrieval from Token Evidence",
-          "status": "Manuscript under review",
-          "source": {
-            "deck": "agent-summary-2026-10-18",
-            "slides": [
-              12
-            ]
-          },
-          "cardLabel": "Beyond the Final Embedding",
-          "arxiv": {
-            "id": "2610.13277",
-            "url": "https://arxiv.org/abs/2610.13277",
-            "title": "Beyond the Final Embedding: Retrieving Memories from Token-Level Evidence",
-            "authors": [
-              "Han Luo",
-              "Zhan Zhuang",
-              "Xu He",
-              "Jujia Zhao",
-              "Yu Li",
-              "Suqin Yuan",
-              "Dong Li",
-              "Lei Feng"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2610.13277",
-            "verifiedOn": "2026-10-29"
-          }
+          "cardLabel": "Beyond the Final Embedding"
         },
         {
-          "title": "NEAR: Neighborhood-Aware Residuals for Memory Retrieval",
+          "publicationId": 143,
           "label": "NEAR: Neighborhood-Aware Residuals for Memory Retrieval",
-          "status": "Manuscript under review",
-          "source": {
-            "deck": "agent-summary-2026-10-18",
-            "slides": [
-              12
-            ]
-          },
-          "cardLabel": "NEAR",
-          "arxiv": {
-            "id": "2610.13314",
-            "url": "https://arxiv.org/abs/2610.13314",
-            "title": "NEAR: Neighborhood-Aware Residuals for Memory Retrieval",
-            "authors": [
-              "Han Luo",
-              "Zhan Zhuang",
-              "Xu He",
-              "Jujia Zhao",
-              "Yu Li",
-              "Suqin Yuan",
-              "Dong Li",
-              "Lei Feng"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2610.13314",
-            "verifiedOn": "2026-10-29"
-          }
+          "cardLabel": "NEAR"
         },
         {
           "title": "Conditioning the Write: Semantic Cues for Continual Long-Context Parametric Memory",
@@ -214,37 +166,9 @@ window.SITE_DATA = {
           "cardLabel": "Conditioning the Write"
         },
         {
-          "title": "MemDev-Bench: Does Memory Help Code Agents? Benchmarking Memory Systems over Real Repository Histories",
+          "publicationId": 144,
           "label": "MemDev-Bench: Does Memory Help Code Agents?",
-          "status": "Manuscript under review",
-          "source": {
-            "deck": "agent-summary-2026-10-18",
-            "slides": [
-              13
-            ]
-          },
-          "cardLabel": "MemDev-Bench",
-          "arxiv": {
-            "id": "2610.27524",
-            "url": "https://arxiv.org/abs/2610.27524",
-            "title": "MemDev-Bench: Does Memory Help Code Agents?Benchmarking Memory Systems over Real Repository Histories",
-            "authors": [
-              "Guorui Chen",
-              "Tao Liu",
-              "Zhenzhen Huang",
-              "Yidan Zhang",
-              "Liyu Jiang",
-              "Shuoyuan Wang",
-              "Hanchen Sun",
-              "Xu He",
-              "Dong Li",
-              "Yihan Hu",
-              "Jianye Hao",
-              "Lei Feng"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2610.27524",
-            "verifiedOn": "2026-10-29"
-          }
+          "cardLabel": "MemDev-Bench"
         }
       ],
       "overview": "I study agents that plan over long interactions, choose tools and reusable skills, and learn from real-world trajectories. My interests include decision-oriented world models, conversational interaction with controllable user simulators, and memory systems that retain experience and retrieve relevant evidence for future tasks.",
@@ -395,54 +319,14 @@ window.SITE_DATA = {
           }
         },
         {
-          "title": "SRPO: Setwise Relative Policy Optimization for Multi-Agent Systems",
+          "publicationId": 137,
           "label": "SRPO: Setwise Relative Policy Optimization for Multi-Agent Systems",
-          "status": "Manuscript under review",
-          "source": {
-            "deck": "agent-summary-2026-10-18",
-            "slides": [
-              6
-            ]
-          },
-          "cardLabel": "SRPO",
-          "arxiv": {
-            "id": "2609.08452",
-            "url": "https://arxiv.org/abs/2609.08452",
-            "title": "SRPO: Setwise Relative Policy Optimization for Multi-Agent Systems",
-            "authors": [
-              "Shengtian Yang",
-              "Ziyu Xiong",
-              "Yu Li",
-              "Yewen Li",
-              "Qingpeng Cai",
-              "Lei Feng"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2609.08452",
-            "verifiedOn": "2026-10-29"
-          }
+          "cardLabel": "SRPO"
         },
         {
-          "title": "Learning from All-Failed Groups via First-Visit Coverage in Long-Horizon Agentic Tasks",
+          "publicationId": 140,
           "label": "CovGPO: Coverage-conditioned Group Policy Optimization",
-          "cardLabel": "CovGPO",
-          "arxiv": {
-            "id": "2607.22724",
-            "url": "https://arxiv.org/abs/2607.22724",
-            "title": "Learning from All-Failed Groups via First-Visit Coverage in Long-Horizon Agentic Tasks",
-            "authors": [
-              "Kaibing Yang",
-              "Guangfeng Cai",
-              "Shengtian Yang",
-              "Shuo He",
-              "Yu Li",
-              "Mengyi Liu",
-              "Pengwei Chen",
-              "Jun Xu",
-              "Lei Feng"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2607.22724",
-            "verifiedOn": "2026-10-31"
-          }
+          "cardLabel": "CovGPO"
         },
         {
           "title": "DE-Venus: A Data-Efficient RLVR Framework for Large Language Models",
@@ -473,27 +357,9 @@ window.SITE_DATA = {
           }
         },
         {
-          "title": "Understanding Diversity Collapse in RLVR via the Lens of Overtraining",
+          "publicationId": 139,
           "label": "BBG: Understanding and mitigating diversity collapse in RLVR",
-          "cardLabel": "BBG",
-          "arxiv": {
-            "id": "2606.15455",
-            "url": "https://arxiv.org/abs/2606.15455",
-            "title": "Understanding Diversity Collapse in RLVR via the Lens of Overtraining",
-            "authors": [
-              "Suqin Yuan",
-              "Jinkun Chen",
-              "Jiyang Zheng",
-              "Muyang Li",
-              "Lei Feng",
-              "Dadong Wang",
-              "Tao Xiang",
-              "Tongliang Liu",
-              "Bo An"
-            ],
-            "verificationUrl": "https://arxiv.org/abs/2606.15455",
-            "verifiedOn": "2026-12-17"
-          }
+          "cardLabel": "BBG"
         }
       ],
       "overview": "I study how agents learn from sparse rewards over many steps. My work uses action histories and dependencies to assign credit, stabilize policy updates, and train agents to make decisions together. I also study how to use verifiable rewards efficiently while preserving diverse reasoning strategies.",
@@ -624,6 +490,87 @@ window.SITE_DATA = {
     }
   ],
   "publications": [
+    {
+      "title": "SRPO: Setwise Relative Policy Optimization for Multi-Agent Systems.",
+      "authorsHtml": "Shengtian Yang, Ziyu Xiong, Yu Li, Yewen Li, Qingpeng Cai, <b>Lei Feng</b>.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=AofsFkzJyv",
+      "noteHtml": "",
+      "sourceIndex": 137
+    },
+    {
+      "title": "Are Human-Aligned LLMs Models of Humans? A Turing-Test Gap in Preference Alignment.",
+      "authorsHtml": "Suqin Yuan, Runqi Lin, Muyang Li, Guan Zhe Hong, Jindong Gu, <b>Lei Feng</b>, Chris Russell, Tongliang Liu.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=6IstnZXa0a",
+      "noteHtml": "",
+      "sourceIndex": 138
+    },
+    {
+      "title": "Understanding Diversity Collapse in RLVR via the Lens of Overtraining.",
+      "authorsHtml": "Suqin Yuan, Jinkun Chen, Jiyang Zheng, Muyang Li, <b>Lei Feng</b>, Dadong Wang, Tao Xiang, Tongliang Liu, Bo An.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=aG4trdtE9L",
+      "noteHtml": "",
+      "sourceIndex": 139
+    },
+    {
+      "title": "Learning from All-Failed Groups via First-Visit Coverage in Long-Horizon Agentic Tasks.",
+      "authorsHtml": "Kaibing Yang, Guangfeng Cai, Shengtian Yang, Yu Li, Shuo He, Pengwei Chen, Mengyi Liu, Jun Xu, <b>Lei Feng</b>.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=C0ksEaef7m",
+      "noteHtml": "",
+      "sourceIndex": 140
+    },
+    {
+      "title": "Spurious Policy Shift: Do Not Be Too Conservative for Your Policy Optimization.",
+      "authorsHtml": "Jianan Chen, Shuo He, <b>Lei Feng</b>.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=NXnnMHlyYx",
+      "noteHtml": "",
+      "sourceIndex": 141
+    },
+    {
+      "title": "Beyond the Final Embedding: Retrieving Memories from Token-Level Evidence.",
+      "authorsHtml": "Han Luo, Zhan Zhuang, Xu He, Jujia Zhao, Yu Li, Suqin Yuan, Dong Li, <b>Lei Feng</b>.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=zVRi84uvR6",
+      "noteHtml": "",
+      "sourceIndex": 142
+    },
+    {
+      "title": "NEAR: Neighborhood-Aware Residuals for Memory Retrieval.",
+      "authorsHtml": "Han Luo, Zhan Zhuang, Xu He, Jujia Zhao, Yu Li, Suqin Yuan, Dong Li, <b>Lei Feng</b>.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=DYJt1cz6Gm",
+      "noteHtml": "",
+      "sourceIndex": 143
+    },
+    {
+      "title": "MemDev-Bench: Does Memory Help Code Agents? Benchmarking Memory Systems over Real Repository Histories.",
+      "authorsHtml": "Guorui Chen, Tao Liu, Zhenzhen Huang, Yidan Zhang, Liyu Jiang, Shuoyuan Wang, Hanchen Sun, Xu He, Dong Li, Yihan Hu, Jianye HAO, <b>Lei Feng</b>.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=nyjeTpcRHY",
+      "noteHtml": "",
+      "sourceIndex": 144
+    },
+    {
+      "title": "Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions.",
+      "authorsHtml": "Bojun Yang, Haochen Zhou, Zhifang Zhang, Haobo Wang, Songze Li, <b>Lei Feng</b>.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=OnQCb08Xe9",
+      "noteHtml": "",
+      "sourceIndex": 145
+    },
     {
       "title": "When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills.",
       "authorsHtml": "Yongli Xiang, Zhifang Zhang, Bojun Yang, Ziming Hong, <b>Lei Feng</b>, Miao Xu, Tongliang Liu.",

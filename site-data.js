@@ -500,24 +500,6 @@ window.SITE_DATA = {
       "sourceIndex": 137
     },
     {
-      "title": "Are Human-Aligned LLMs Models of Humans? A Turing-Test Gap in Preference Alignment.",
-      "authorsHtml": "Suqin Yuan, Runqi Lin, Muyang Li, Guan Zhe Hong, Jindong Gu, <b>Lei Feng</b>, Chris Russell, Tongliang Liu.",
-      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=6IstnZXa0a",
-      "noteHtml": "",
-      "sourceIndex": 138
-    },
-    {
-      "title": "Understanding Diversity Collapse in RLVR via the Lens of Overtraining.",
-      "authorsHtml": "Suqin Yuan, Jinkun Chen, Jiyang Zheng, Muyang Li, <b>Lei Feng</b>, Dadong Wang, Tao Xiang, Tongliang Liu, Bo An.",
-      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
-      "year": 2027,
-      "url": "https://openreview.net/forum?id=aG4trdtE9L",
-      "noteHtml": "",
-      "sourceIndex": 139
-    },
-    {
       "title": "Learning from All-Failed Groups via First-Visit Coverage in Long-Horizon Agentic Tasks.",
       "authorsHtml": "Kaibing Yang, Guangfeng Cai, Shengtian Yang, Yu Li, Shuo He, Pengwei Chen, Mengyi Liu, Jun Xu, <b>Lei Feng</b>.",
       "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
@@ -570,6 +552,24 @@ window.SITE_DATA = {
       "url": "https://openreview.net/forum?id=OnQCb08Xe9",
       "noteHtml": "",
       "sourceIndex": 145
+    },
+    {
+      "title": "Are Human-Aligned LLMs Models of Humans? A Turing-Test Gap in Preference Alignment.",
+      "authorsHtml": "Suqin Yuan, Runqi Lin, Muyang Li, Guan Zhe Hong, Jindong Gu, <b>Lei Feng</b>, Chris Russell, Tongliang Liu.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=6IstnZXa0a",
+      "noteHtml": "",
+      "sourceIndex": 138
+    },
+    {
+      "title": "Understanding Diversity Collapse in RLVR via the Lens of Overtraining.",
+      "authorsHtml": "Suqin Yuan, Jinkun Chen, Jiyang Zheng, Muyang Li, <b>Lei Feng</b>, Dadong Wang, Tao Xiang, Tongliang Liu, Bo An.",
+      "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=aG4trdtE9L",
+      "noteHtml": "",
+      "sourceIndex": 139
     },
     {
       "title": "When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills.",

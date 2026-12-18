@@ -492,7 +492,7 @@ window.SITE_DATA = {
   "publications": [
     {
       "title": "SRPO: Setwise Relative Policy Optimization for Multi-Agent Systems.",
-      "authorsHtml": "Shengtian Yang, Ziyu Xiong, Yu Li, Yewen Li, Qingpeng Cai, <b>Lei Feng</b>.",
+      "authorsHtml": "Shengtian Yang, Ziyu Xiong, Yu Li, Yewen Li, Qingpeng Cai, <b>Lei Feng*</b>.",
       "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
       "year": 2027,
       "url": "https://openreview.net/forum?id=AofsFkzJyv",
@@ -501,7 +501,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Learning from All-Failed Groups via First-Visit Coverage in Long-Horizon Agentic Tasks.",
-      "authorsHtml": "Kaibing Yang, Guangfeng Cai, Shengtian Yang, Yu Li, Shuo He, Pengwei Chen, Mengyi Liu, Jun Xu, <b>Lei Feng</b>.",
+      "authorsHtml": "Kaibing Yang, Guangfeng Cai, Shengtian Yang, Yu Li, Shuo He, Pengwei Chen, Mengyi Liu, Jun Xu, <b>Lei Feng*</b>.",
       "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
       "year": 2027,
       "url": "https://openreview.net/forum?id=C0ksEaef7m",
@@ -510,7 +510,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Spurious Policy Shift: Do Not Be Too Conservative for Your Policy Optimization.",
-      "authorsHtml": "Jianan Chen, Shuo He, <b>Lei Feng</b>.",
+      "authorsHtml": "Jianan Chen, Shuo He, <b>Lei Feng*</b>.",
       "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
       "year": 2027,
       "url": "https://openreview.net/forum?id=NXnnMHlyYx",
@@ -519,7 +519,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Beyond the Final Embedding: Retrieving Memories from Token-Level Evidence.",
-      "authorsHtml": "Han Luo, Zhan Zhuang, Xu He, Jujia Zhao, Yu Li, Suqin Yuan, Dong Li, <b>Lei Feng</b>.",
+      "authorsHtml": "Han Luo, Zhan Zhuang, Xu He, Jujia Zhao, Yu Li, Suqin Yuan, Dong Li, <b>Lei Feng*</b>.",
       "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
       "year": 2027,
       "url": "https://openreview.net/forum?id=zVRi84uvR6",
@@ -528,7 +528,7 @@ window.SITE_DATA = {
     },
     {
       "title": "NEAR: Neighborhood-Aware Residuals for Memory Retrieval.",
-      "authorsHtml": "Han Luo, Zhan Zhuang, Xu He, Jujia Zhao, Yu Li, Suqin Yuan, Dong Li, <b>Lei Feng</b>.",
+      "authorsHtml": "Han Luo, Zhan Zhuang, Xu He, Jujia Zhao, Yu Li, Suqin Yuan, Dong Li, <b>Lei Feng*</b>.",
       "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
       "year": 2027,
       "url": "https://openreview.net/forum?id=DYJt1cz6Gm",
@@ -537,7 +537,7 @@ window.SITE_DATA = {
     },
     {
       "title": "MemDev-Bench: Does Memory Help Code Agents? Benchmarking Memory Systems over Real Repository Histories.",
-      "authorsHtml": "Guorui Chen, Tao Liu, Zhenzhen Huang, Yidan Zhang, Liyu Jiang, Shuoyuan Wang, Hanchen Sun, Xu He, Dong Li, Yihan Hu, Jianye HAO, <b>Lei Feng</b>.",
+      "authorsHtml": "Guorui Chen, Tao Liu, Zhenzhen Huang, Yidan Zhang, Liyu Jiang, Shuoyuan Wang, Hanchen Sun, Xu He, Dong Li, Yihan Hu, Jianye HAO, <b>Lei Feng*</b>.",
       "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
       "year": 2027,
       "url": "https://openreview.net/forum?id=nyjeTpcRHY",
@@ -546,7 +546,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions.",
-      "authorsHtml": "Bojun Yang, Haochen Zhou, Zhifang Zhang, Haobo Wang, Songze Li, <b>Lei Feng</b>.",
+      "authorsHtml": "Bojun Yang, Haochen Zhou, Zhifang Zhang, Haobo Wang, Songze Li, <b>Lei Feng*</b>.",
       "venueHtml": "<i>Proceedings of the 15th International Conference on Learning Representations (<b>ICLR'27</b>)</i>, accepted, 2027.",
       "year": 2027,
       "url": "https://openreview.net/forum?id=OnQCb08Xe9",

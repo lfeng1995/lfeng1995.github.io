@@ -1950,12 +1950,12 @@ window.SITE_DATA = {
       ]
     },
     {
-      "title": "Program Committee Co-Chair",
-      "html": "<ul> <li><p> <a href=\"https://mlnlp.org/mlnlp2026/\">5th Conference on Machine Learning Algorithms and Natural Language Processing (MLNLP 2026)</a> </p></li> </ul>",
+      "title": "Conference Program Co-Chair",
+      "html": "<ul> <li><p> <a href=\"https://mlnlp.org/mlnlp2026/\">The 5th Conference on Machine Learning Algorithms and Natural Language Processing (MLNLP 2026)</a> </p></li> </ul>",
       "items": [
         {
-          "text": "5th Conference on Machine Learning Algorithms and Natural Language Processing (MLNLP 2026)",
-          "html": "<a href=\"https://mlnlp.org/mlnlp2026/\">5th Conference on Machine Learning Algorithms and Natural Language Processing (MLNLP 2026)</a>"
+          "text": "The 5th Conference on Machine Learning Algorithms and Natural Language Processing (MLNLP 2026)",
+          "html": "<a href=\"https://mlnlp.org/mlnlp2026/\">The 5th Conference on Machine Learning Algorithms and Natural Language Processing (MLNLP 2026)</a>"
         }
       ]
     },

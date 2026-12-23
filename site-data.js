@@ -1950,6 +1950,16 @@ window.SITE_DATA = {
       ]
     },
     {
+      "title": "Program Committee Co-Chair",
+      "html": "<ul> <li><p> <a href=\"https://mlnlp.org/mlnlp2026/\">5th Conference on Machine Learning Algorithms and Natural Language Processing (MLNLP 2026)</a> </p></li> </ul>",
+      "items": [
+        {
+          "text": "5th Conference on Machine Learning Algorithms and Natural Language Processing (MLNLP 2026)",
+          "html": "<a href=\"https://mlnlp.org/mlnlp2026/\">5th Conference on Machine Learning Algorithms and Natural Language Processing (MLNLP 2026)</a>"
+        }
+      ]
+    },
+    {
       "title": "Conference Area Chair",
       "html": "<ul> <li><p> International Conference on Machine Learning (ICML): 2025, 2026, 2027 </p></li> <li><p> International Conference on Learning Representations (ICLR): 2025, 2026, 2027 </p></li> <li><p> Annual Conference on Neural Information Processing Systems (NeurIPS): 2024, 2025, 2026 (Top AC) </p></li> <li><p> AAAI Conference on Artificial Intelligence (AAAI): 2026, 2027 </p></li> <li><p> International Joint Conference on Artificial Intelligence (IJCAI): 2025, 2026 </p></li> <li><p> ACM International Conference on Multimedia (ACM MM): 2027 </p></li> </ul>",
       "items": [

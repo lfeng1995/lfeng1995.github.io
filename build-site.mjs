@@ -87,7 +87,14 @@ function representativeWorks(theme) {
 const researchTopics = data.researchThemes.map(theme => `<article class="research-topic" aria-labelledby="${escape(theme.id)}-title"><div class="research-card-heading"><h3 id="${escape(theme.id)}-title">${escape(theme.title)}</h3></div><img class="research-diagram" src="${escape(theme.diagram)}" alt="${escape(theme.diagramAlt)}" width="320" height="280"><div class="research-description"><p>${escape(theme.overview)}</p></div>${representativeWorks(theme)}</article>`).join('');
 const years = [...new Set(data.publications.map(p => p.year))].sort((a, b) => b - a);
 const publicationList = () => `<nav class="year-navigation" aria-label="Publication years">${years.map(year => link(`#year-${year}`, String(year))).join('')}</nav><div class="papers">${years.map(year => `<section class="publication-year" data-year-group="${year}" id="year-${year}"><h3 class="publication-year-heading">${year}</h3>${data.publications.filter(p => p.year === year).map(paper).join('\n')}</section>`).join('\n')}</div>`;
-const serviceRank = s => /Editorial/i.test(s.title) ? 0 : /Area Chair/i.test(s.title) ? 1 : /Senior Program Committee/i.test(s.title) ? 2 : /Organizer/i.test(s.title) ? 3 : 4;
+function serviceRank({ title }) {
+  if (/Editorial/i.test(title)) return 0;
+  if (/Program Committee Co-Chair/i.test(title)) return 1;
+  if (/Area Chair/i.test(title)) return 2;
+  if (/Senior Program Committee/i.test(title)) return 3;
+  if (/Organizer/i.test(title)) return 4;
+  return 5;
+}
 const serviceSections = [...data.services].sort((a, b) => serviceRank(a) - serviceRank(b));
 function teamMember(member) {
   const person = typeof member === 'string' ? { name: member } : member;
